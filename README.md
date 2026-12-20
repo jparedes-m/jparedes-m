@@ -1,7 +1,9 @@
 ### Hi, I'm Jorge Paredes
 
-Economist Intern at FAO's Agrifood Economics and Policy Division in Rome. I work on causal inference and nowcasting with administrative, survey, and satellite data, applied to development, agricultural, and climate policy.
+Economist Intern at FAO's Agrifood Economics and Policy Division in Rome. I estimate causal effects and build nowcasts with administrative, survey and satellite data to inform development, agricultural and climate policy.
 
-**Tools:** R · Python · Stata · MATLAB · Julia · LaTeX
+- **Research:** discrimination field experiments (IDB), emissions risks of agricultural support (FAO WP 26-08), El Niño shocks to agrifood systems, crop yield nowcasting from Earth observation
+- **Methods:** DiD and event studies, synthetic control, local projections, SVARs, mixed-effects models, machine learning
+- **Tools:** R · Python · Stata · MATLAB · Julia · LaTeX
 
-[Website](https://jparedes-m.github.io) · [LinkedIn](https://www.linkedin.com/in/jparedes-m/) · jorge.paredes@bse.eu
+[Website](https://jparedes-m.github.io) · [CV](https://jparedes-m.github.io/cv/) · [Google Scholar](https://scholar.google.com/citations?user=pIB6JZAAAAAJ) · [LinkedIn](https://www.linkedin.com/in/jparedes-m/) · [Email](mailto:jorge.paredes@bse.eu)
